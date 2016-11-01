@@ -34,21 +34,44 @@ The tiles on the grid can be dragged on horizontal and vertical carousels.  Only
   * Gameplay
   * Transition
 * Nodes/Sprites
+  * Bar
+  * Bartender
+  * Patron
+  * Grid
+  * Tile
   * Recap
   * ReviveProp
-  
-
 
 ## Implementation
 
 ### Completed
 
 * Bar
+  * Layout
+  * Customer behavior
+  * Bartender handling events, behavior
+  * Game end condition
 
 * Grid
+  * Tiles Spawn
+  * Carousel
+  * Match Detection
+  * Tile Settling/ Cascading
+  * Grid Generation
+
+* Score/ High score tracking
+* Recap screen
+* Incentivized Continue with Interstitial Ad
 
 ### Remaining
 
-* Bar
+* Tutorial
+* Pause Node
+
+* Patron - indicator when close to game end
 
 * Grid
+  * Potential match highlighting
+  * Event when large or combo matches occur
+
+* Updated assets
