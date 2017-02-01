@@ -2,7 +2,7 @@
 
 ### Summary
 
-Drunk Crush is a bar tending themed match 3 mobile game.  The gameplay is real time and intended on mirroring the frantic and high energy environment found in that particular service industry.  The grid doesn't behave like your typical match 3 game.
+Last Call is a bar tending themed match 3 mobile game.  The gameplay is real time and intended on mirroring the frantic and high energy environment found in that particular service industry.  The grid doesn't behave like your typical match 3 game.
 
 ### Objective
 
@@ -28,11 +28,10 @@ The second area of the game is the grid.  It at first appears to be a typical ma
 
 The tiles on the grid can be dragged on horizontal and vertical carousels.  Only one horizontal or vertical carousel will be active at once.  When a drag ends, the grid will determine if the carousel is near a match.  If it is, it will animate to the match.  Else the carousel will animate back to its original position.
 
-### Classes/CCBs
+### Classes
 * Scenes
   * MainMenu
   * Gameplay
-  * Transition
 * Nodes/Sprites
   * Bar
   * Bartender
@@ -59,7 +58,6 @@ The tiles on the grid can be dragged on horizontal and vertical carousels.  Only
   * Tile Settling/ Cascading
   * Grid Generation
 
-* Score/ High score tracking
 * Recap screen
 * Incentivized Continue with Interstitial Ad
 
@@ -67,6 +65,7 @@ The tiles on the grid can be dragged on horizontal and vertical carousels.  Only
 
 * Tutorial
 * Pause Node
+* Score/ High score tracking
 
 * Patron - indicator when close to game end
 
